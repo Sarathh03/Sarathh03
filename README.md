@@ -146,20 +146,25 @@ A research-oriented project exploring graph-conditioned vector floorplan generat
 Rajalakshmi Engineering College, Chennai
 
 - Expected Graduation: May 2027
-- CGPA: 7.86
+- CGPA: **7.95**
 
 ---
 
-## `06` / GITHUB ACTIVITY
+## `06` / ENGINEERING FOCUS
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sarathh03&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sarathh03&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://img.shields.io/badge/01-Agentic%20AI-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/02-AWS%20Cloud-FF9900?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/03-Data%20Engineering-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/04-Machine%20Learning-7C3AED?style=for-the-badge" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Sarathh03&theme=tokyonight&hide_border=true" width="65%" />
-</p>
+I focus on building practical engineering solutions through:
+
+- Designing intelligent and agentic workflows.
+- Developing cloud-based and serverless applications.
+- Building data pipelines and analytical platforms.
+- Exploring machine learning and real-world AI applications.
 
 ---
 
